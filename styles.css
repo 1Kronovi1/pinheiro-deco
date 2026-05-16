@@ -82,7 +82,7 @@ h1,h2,h3,h4{font-family:var(--font-serif);font-weight:500;letter-spacing:-.02em;
 .btn-ghost:hover{background:rgba(247,244,236,.1);border-color:var(--background)}
 .btn-accent{background:var(--accent);color:var(--accent-foreground);padding:1.25rem 2.5rem;font-size:.75rem}
 .btn-accent:hover{box-shadow:0 0 50px rgba(201,169,106,.6);transform:translateY(-2px)}
-.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:2;color:rgba(247,244,236,.7);display:flex;flex-direction:column;align-items:center;gap:.75rem;font-size:.65rem;text-transform:uppercase;letter-spacing:.4em}
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:2;color:rgba(247,244,236,.7);display:flex;flex-direction:column;align-items:center;gap:.75rem;font-size:.65rem;text-transform:uppercase;letter-spacing:.4em;margin-left: 70px;}
 .line-v{width:1px;height:2.5rem;background:rgba(247,244,236,.6);animation:bob 2s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
 
